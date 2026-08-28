@@ -375,7 +375,7 @@ export default function App() {
             NSG
           </div>
           <p className="text-slate-500 text-[10px] md:text-xs font-medium tracking-widest uppercase">
-            © 2026 NSG. Firma de Tecnología Aplicada.
+            © 2026 NSG New Strategy Group. Firma de Tecnología Aplicada.
           </p>
         </div>
       </footer>
